@@ -1,0 +1,11 @@
+[package]
+name = "volt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+blitz-dom = "0.2.4"
+blitz-paint = "0.2.1"
+blitz-shell = "0.2.3"
+blitz-traits = "0.2.0"
+rquickjs = "0.11.0"
